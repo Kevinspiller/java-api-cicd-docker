@@ -1,1 +1,1 @@
-[![core-api-pipeline](https://github.com/Kevinspiller/java-api-cicd-docker/actions/workflows/pipeline.yml/badge.svg)](https://github.com/Kevinspiller/java-api-cicd-docker/actions/workflows/pipeline.yml)
+
